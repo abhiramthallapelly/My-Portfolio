@@ -1,0 +1,61 @@
+Create a modern, fully responsive, and highly interactive personal portfolio website using only HTML5, CSS3, and vanilla JavaScript (no frameworks).
+
+The portfolio is for:
+
+Name: Abhiram Thallapelly
+Role: Front-End Engineer
+Location: Hyderabad
+Email: abhiramthallapelli95@gmail.com
+LinkedIn and GitHub sections included
+
+Professional Summary:
+Passionate and detail-oriented Front-End Engineer with strong skills in HTML, CSS, JavaScript, and React. Focused on building engaging and user-centric web applications.
+
+Skills:
+Programming: Java, C, Python
+Web: HTML5, CSS3, JavaScript, React.js
+Database: SQL, MongoDB
+Tools: Git, GitHub, VS Code, Figma, MATLAB
+
+Projects:
+1. Secure File Encrypter (Java-based encryption app with password security)
+2. Amazon Clone (Responsive e-commerce app using React with dynamic product rendering)
+3. Personal Portfolio Website (Responsive design with smooth navigation)
+
+Education:
+B-Tech CSE (2023–2027) – GPA 7.35
+Diploma – 80%
+Secondary – GPA 9.8
+
+Certifications:
+- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
+- Java Certification – Infosys Springboard
+- NPTEL Cloud Computing Certificate
+
+Website Requirements:
+- Clean modern UI with professional color palette (dark + gradient theme)
+- Fully responsive (mobile, tablet, desktop)
+- Sticky navigation bar with smooth scrolling
+- Hero section with animated typing effect
+- About section
+- Skills section with animated progress bars
+- Projects section with hover effects and live demo buttons
+- Education & Certifications timeline design
+- Contact section with working contact form validation (JavaScript)
+- Scroll reveal animations
+- Back-to-top button
+- Dark/Light mode toggle
+- Smooth transitions and micro-interactions
+- SEO optimized structure
+- Well-organized folder structure (index.html, style.css, script.js)
+
+Add advanced UI features like:
+- Glassmorphism or Neumorphism design
+- Gradient buttons
+- Animated icons
+- Hover card effects
+- Scroll progress bar
+
+Make the code clean, professional, and production-ready.
+Use modern CSS (Flexbox + Grid).
+Use semantic HTML.
